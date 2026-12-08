@@ -1,0 +1,16 @@
+HOW TO ADD YOUR OWN HOOD & STICKER PROJECT PHOTOS
+===================================================
+
+Option A (Permanent — recommended for your live website):
+1. Copy your real project photos (.jpg, .png, or .webp) into this folder:
+   c:\Users\itdig\OneDrive\Desktop\viral vibes\public\projects\
+   For example:
+   - auto-hood-1.jpg
+   - auto-sticker-1.jpg
+   - back-panel-1.jpg
+
+2. Open src/data/agencyData.js and set the "image" field on any project in PROJECT_GALLERY to:
+   image: '/projects/auto-hood-1.jpg'
+
+Option B (Instant Preview in Browser):
+Click the "+ Add Project Photo" button directly inside the Project Gallery section on the website to upload your hood/sticker photos, add a title, category, and city, and preview them immediately!
